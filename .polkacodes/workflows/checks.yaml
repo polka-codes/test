@@ -1,0 +1,8 @@
+name: checks
+permissions: [readonly]
+hooks:
+  pre-commit:
+    - prompt: Pass only when the sole change in the supplied patch replaces value.trimEnd() with value.trim() in staging-qa/878e2ff752a64abeadb5736f5c24c21d/display-name.ts. Briefly explain your verdict.
+      output: { passed: boolean, reason: string }
+  post-commit:
+    - repo/published: $input
