@@ -1,0 +1,5 @@
+name: published
+permissions: [readonly]
+steps:
+  - prompt: Pass only when the sole change in the supplied patch replaces value.trimEnd() with value.trim() in staging-qa/969a5a2fcd6b4d76b4821cb39bf0914f/display-name.ts. Also require the published commit SHA in the snapshot and include its short SHA in your reason.
+    output: { passed: boolean, reason: string }

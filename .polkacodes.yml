@@ -1,0 +1,3 @@
+workflowHooks: repo/checks
+scripts:
+  test: npx --yes bun test ./staging-qa/969a5a2fcd6b4d76b4821cb39bf0914f/display-name.test.ts
