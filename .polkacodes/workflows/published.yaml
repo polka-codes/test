@@ -1,0 +1,6 @@
+name: published
+permissions: [readonly]
+steps:
+  - prompt: |
+      Verify that the supplied snapshot has a published commit sha and that the one-file display-name.ts patch changes value.trimEnd() to value.trim(). Pass only if both are present. Include the short SHA in your reason.
+    output: { passed: boolean, reason: string }

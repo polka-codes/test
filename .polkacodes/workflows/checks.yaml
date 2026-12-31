@@ -1,0 +1,9 @@
+name: checks
+permissions: [readonly]
+hooks:
+  pre-commit:
+    - prompt: |
+        Check the supplied patch. Pass only if the sole change to display-name.ts replaces value.trimEnd() with value.trim(). Briefly explain what you found.
+      output: { passed: boolean, reason: string }
+  post-commit:
+    - repo/published: $input
